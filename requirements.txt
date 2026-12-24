@@ -1,0 +1,12 @@
+# ClaimShield - direct dependencies (pinned to the versions used for the shipped run)
+# Python 3.14.2 was used during development; Python 3.11+ should also work.
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+shap==0.54.1
+pyarrow==26.0.1
+plotly==7.2.0
+streamlit==1.69.0
+openpyxl==3.1.5
+defusedxml==0.7.1

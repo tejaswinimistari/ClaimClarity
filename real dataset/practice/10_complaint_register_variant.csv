@@ -1,0 +1,68 @@
+Insurer,Complaint ID,Received Date,Resolved Date,Complaint Status,Issue,Outcome,Compensation
+XYZ Health,CMP-00001,2025-05-14,2025-06-08,Closed,Documentation,Rejected,
+ABC General,CMP-00002,2024-06-05,2024-07-04,Closed,Wrong premium,Rejected,27230.0
+ABC General,CMP-00003,2024-05-26,2024-07-21,Closed,Agent mis-selling,Rejected,8310.0
+,CMP-00004,2024-09-15,2024-11-29,Closed,Wrong premium,Pending,
+XYZ Health,CMP-00005,2025-05-16,2025-07-18,Closed,Policy cancellation,Rejected,
+XYZ Health,CMP-00006,2024-03-09,2024-03-20,Closed,Claim delay,Upheld,
+XYZ Health,CMP-00007,2024-05-19,2024-07-22,Closed,Agent mis-selling,Partially Upheld,
+XYZ Health,CMP-00008,2024-10-19,2024-12-18,Closed,Wrong premium,Pending,
+PQR Life,CMP-00009,2024-05-15,2024-07-24,Closed,Policy cancellation,Upheld,
+LMN Motor,CMP-00010,2024-08-17,,Rejected,Documentation,Pending,
+ABC General,CMP-00011,2024-07-11,2024-07-29,Closed,Agent mis-selling,Rejected,
+LMN Motor,CMP-00012,2024-02-10,2024-02-13,Closed,Wrong premium,Pending,
+PQR Life,CMP-00013,2024-01-20,2024-03-27,Closed,Policy cancellation,Upheld,
+PQR Life,CMP-00014,2024-02-25,,Open,Claim delay,Pending,11600.0
+PQR Life,CMP-00015,2025-01-06,2025-01-30,Closed,Wrong premium,Upheld,
+ABC General,CMP-00016,2025-07-06,2025-09-04,Closed,Agent mis-selling,Upheld,23410.0
+ABC General,CMP-00017,2025-06-04,2025-07-23,Closed,Claim delay,Rejected,25350.0
+ABC General,CMP-00018,2025-01-23,,Pending,Policy cancellation,Upheld,1850.0
+ABC General,CMP-00019,2025-05-31,2025-06-22,Closed,Documentation,Pending,31380.0
+PQR Life,CMP-00020,2024-09-08,,Open,Policy cancellation,Upheld,44140.0
+XYZ Health,CMP-00021,2024-11-04,,Open,Claim delay,Partially Upheld,
+XYZ Health,CMP-00022,2024-12-24,2025-01-25,Closed,Wrong premium,Partially Upheld,
+XYZ Health,CMP-00023,2024-08-14,2024-08-26,Closed,Agent mis-selling,Pending,
+LMN Motor,CMP-00024,2024-05-31,2024-08-20,Closed,Wrong premium,Pending,
+XYZ Health,CMP-00025,2025-01-27,,Open,Policy cancellation,Partially Upheld,
+XYZ Health,CMP-00026,2024-06-18,2024-07-31,Closed,Documentation,Upheld,
+XYZ Health,CMP-00027,2024-11-06,,Pending,Policy cancellation,Pending,29270.0
+LMN Motor,CMP-00028,2024-02-11,2024-03-25,Closed,Policy cancellation,Upheld,16060.0
+XYZ Health,CMP-00029,2024-04-29,2024-07-01,Closed,Documentation,Upheld,7110.0
+ABC General,CMP-00030,2024-01-30,,Pending,Documentation,Rejected,16940.0
+LMN Motor,CMP-00031,2024-12-10,,Pending,Claim delay,Upheld,28290.0
+LMN Motor,CMP-00032,2025-03-28,2025-04-30,Closed,Wrong premium,Pending,
+ABC General,CMP-00033,2025-05-07,,Pending,Agent mis-selling,Upheld,
+PQR Life,CMP-00034,2025-03-31,,Pending,Agent mis-selling,Partially Upheld,26030.0
+,CMP-00035,2025-05-31,,Open,Wrong premium,Rejected,
+LMN Motor,CMP-00036,2024-01-03,2024-01-29,Closed,Documentation,Partially Upheld,
+LMN Motor,CMP-00037,2025-03-06,,Open,Policy cancellation,Upheld,
+PQR Life,CMP-00038,2024-07-03,2024-09-11,Closed,Policy cancellation,Partially Upheld,
+ABC General,CMP-00039,2024-12-28,2025-01-26,Closed,Claim delay,Partially Upheld,
+,CMP-00040,2024-02-19,2024-02-23,Closed,Wrong premium,Pending,18020.0
+ABC General,CMP-00041,2024-05-03,2024-05-09,Closed,Documentation,Partially Upheld,
+ABC General,CMP-00042,2024-09-19,2024-10-09,Closed,Wrong premium,Partially Upheld,16060.0
+ABC General,CMP-00043,2024-05-30,2024-06-23,Closed,Wrong premium,Pending,
+ABC General,CMP-00044,2024-12-11,2025-03-08,Closed,Agent mis-selling,Pending,
+LMN Motor,CMP-00045,2025-05-22,2025-06-22,Closed,Documentation,Rejected,
+ABC General,CMP-00046,2024-11-04,2025-01-26,Closed,Policy cancellation,Rejected,
+ABC General,CMP-00047,2025-06-07,,Rejected,Wrong premium,Rejected,
+ABC General,CMP-00048,2024-03-16,2024-03-22,Closed,Agent mis-selling,Pending,1100.0
+LMN Motor,CMP-00049,2024-09-04,2024-09-13,Closed,Policy cancellation,Partially Upheld,
+ABC General,CMP-00050,2025-01-28,,Open,Claim delay,Partially Upheld,30680.0
+XYZ Health,CMP-00051,2024-03-25,,Open,Agent mis-selling,Partially Upheld,
+ABC General,CMP-00052,2024-12-09,2025-01-04,Closed,Claim delay,Rejected,47590.0
+ABC General,CMP-00053,2024-08-17,,Rejected,Agent mis-selling,Pending,11770.0
+ABC General,CMP-00054,2024-09-18,,Open,Agent mis-selling,Rejected,
+LMN Motor,CMP-00055,2024-10-24,,Open,Wrong premium,Pending,21450.0
+XYZ Health,CMP-00056,2024-06-15,2024-07-26,Closed,Claim delay,Pending,2660.0
+,CMP-00057,2025-01-27,2025-03-01,Closed,Wrong premium,Partially Upheld,
+PQR Life,CMP-00058,2025-05-29,2025-06-17,Closed,Agent mis-selling,Rejected,
+PQR Life,CMP-00059,2024-03-17,,Pending,Wrong premium,Upheld,
+LMN Motor,CMP-00060,2024-02-16,2024-04-03,Closed,Wrong premium,Rejected,
+PQR Life,CMP-00061,2024-05-26,2024-08-16,Closed,Documentation,Pending,38630.0
+LMN Motor,CMP-00062,2024-03-22,,Pending,Claim delay,Pending,18840.0
+LMN Motor,CMP-00063,2024-08-11,2024-10-30,Closed,Claim delay,Upheld,
+ABC General,CMP-00064,2024-07-30,2024-10-27,Closed,Claim delay,Rejected,
+LMN Motor,CMP-00065,2024-05-11,,Pending,Agent mis-selling,Pending,17340.0
+,CMP-00004,2024-09-15,2024-11-29,Closed,Wrong premium,Pending,
+LMN Motor,CMP-00031,2024-12-10,,Pending,Claim delay,Upheld,28290.0

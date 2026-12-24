@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 52" width="230" height="52">
+  <defs>
+    <linearGradient id="csShield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E8A87"/>
+      <stop offset="1" stop-color="#0B1F3A"/>
+    </linearGradient>
+  </defs>
+  <path d="M26 4 L45 11.5 V25 C45 36.5 36.8 44.2 26 47.5 C15.2 44.2 7 36.5 7 25 V11.5 Z" fill="url(#csShield)"/>
+  <polyline points="14,26 20,26 23.2,18.5 27.2,32.5 30.2,25 38,25" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="38" cy="25" r="2.3" fill="#7FE3D9"/>
+  <text x="56" y="28" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1F3A" letter-spacing="-0.3">ClaimShield</text>
+  <text x="57" y="42.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="2.05" fill="#0E7C7B">LEAKAGE &amp; FRAUD ANALYTICS</text>
+</svg>

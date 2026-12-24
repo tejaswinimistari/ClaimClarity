@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#5CE1BF"
+backgroundColor = "#0A1117"
+secondaryBackgroundColor = "#142129"
+textColor = "#EDF5F6"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+disconnectedSessionTTL = 5
